@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <linearGradient id="fav-orb-green" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00D284" />
+      <stop offset="50%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#38BDF8" />
+    </linearGradient>
+    <radialGradient id="fav-orb-bg" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0E2820" />
+      <stop offset="100%" stop-color="#06120E" />
+    </radialGradient>
+  </defs>
+  <!-- Outer Protective Shell -->
+  <circle cx="50" cy="50" r="46" fill="url(#fav-orb-bg)" stroke="#00D284" stroke-width="2.5" />
+  
+  <!-- 360 Counter-Orbit Dashed Data Ring -->
+  <ellipse cx="50" cy="50" rx="38" ry="16" fill="none" stroke="#00D284" stroke-opacity="0.4" stroke-width="1.4" stroke-dasharray="3 3" transform="rotate(32 50 50)" />
+  
+  <!-- Primary 360 Orbital Ring -->
+  <ellipse cx="50" cy="50" rx="42" ry="18" fill="none" stroke="url(#fav-orb-green)" stroke-width="3" stroke-linecap="round" transform="rotate(-28 50 50)" />
+  
+  <!-- IoT Telemetry Satellite Nodes -->
+  <circle cx="79" cy="34" r="3.8" fill="#00D284" />
+  <circle cx="21" cy="66" r="3.2" fill="#38BDF8" />
+  <circle cx="68" cy="74" r="2.5" fill="#10B981" />
+
+  <!-- Smart Biometric Paw Print -->
+  <ellipse cx="50" cy="58" rx="13" ry="9.5" fill="#FFFFFF" />
+  <ellipse cx="35" cy="44" rx="4.5" ry="6.5" fill="#00D284" transform="rotate(-20 35 44)" />
+  <ellipse cx="44" cy="36" rx="4.5" ry="7" fill="#10B981" transform="rotate(-7 44 36)" />
+  <ellipse cx="56" cy="36" rx="4.5" ry="7" fill="#10B981" transform="rotate(7 56 36)" />
+  <ellipse cx="65" cy="44" rx="4.5" ry="6.5" fill="#00D284" transform="rotate(20 65 44)" />
+</svg>

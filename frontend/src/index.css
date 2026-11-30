@@ -2,19 +2,43 @@
 @tailwind components;
 @tailwind utilities;
 
+/* ── Bharat Pashudhan (Government of India / NDLM) Root Design Tokens ── */
+:root {
+  --primary: #007BFF;
+  --secondary: #6C757D;
+  --color-1: #3C3C3C;
+  --color-2: #124C60;
+  --color-5: #CCCCCC;
+  --color-6: #F5F8FF;
+  --color-7: #FFFFFF;
+  --radius-sm: 5px;
+  --radius-md: 20px;
+  --shadow-sm: rgba(0, 0, 0, 0.16) 0px 3px 6px 0px;
+  --duration-base: 0.2s ease-in-out;
+  --duration-slow: transform 0.6s ease-in-out;
+}
+
 html, body, #root {
   height: 100%;
 }
 
+body {
+  font-family: 'Noto Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--color-6);
+  color: var(--color-1);
+  -webkit-font-smoothing: antialiased;
+}
+
 ::selection {
-  background-color: #d3e6da;
+  background-color: #CBE2FF;
+  color: #124C60;
 }
 
 .scrollbar-thin::-webkit-scrollbar {
   width: 6px;
 }
 .scrollbar-thin::-webkit-scrollbar-thumb {
-  background-color: #a7cdb5;
+  background-color: #B0C7DE;
   border-radius: 999px;
 }
 
